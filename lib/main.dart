@@ -39,13 +39,26 @@ class MainApp extends StatelessWidget {
                   child: Text(
                     'Boite Corneil',
                     style: TextStyle(color: Colors.white, fontSize: 18),
-          
+
                   ),
               ),
+
+                    Stack(
+                      alignment: Alignment.topLeft,
+                      children: [
+                        Container(width: 200, height: 200, color: const Color.fromARGB(255, 17, 33, 140)),
+                        Icon(Icons.star, size: 100, color: Colors.amber),
+                        Text(
+                          "Superpose !",
+                          style: TextStyle(color: Colors.white, fontSize: 20, fontWeight: FontWeight.bold),
+                        ),
+                       ],
+                       ),
+
             ],
+                  ),
+              ),
           ),
-        ),
-      ),
-    );
+        );
   }
 }

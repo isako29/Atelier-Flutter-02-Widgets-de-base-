@@ -55,6 +55,17 @@ class MainApp extends StatelessWidget {
                        ],
                        ),
 
+                       Row(
+                        mainAxisAlignment: MainAxisAlignment.spaceAround,
+                        crossAxisAlignment: CrossAxisAlignment.center,
+                        children: [
+                          Icon(Icons.home, color: const Color.fromARGB(255, 17, 33, 140), size: 40),
+                          Icon(Icons.star, color: Colors.amber, size: 40),
+                           Icon(Icons.settings, color: Colors.grey, size: 40),
+                           Icon(Icons.telegram, color: Colors.orangeAccent, size: 40),
+                        ],
+                       ),
+
             ],
                   ),
               ),

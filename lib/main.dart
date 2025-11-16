@@ -17,8 +17,8 @@ class MainApp extends StatelessWidget {
               Text('Hello World!'),
               Text('ISAKO 29 '),
               Container(
-                margin: EdgeInsets.all(20),
-                padding: EdgeInsets.all(16),
+                margin: EdgeInsets.all(15),
+                padding: EdgeInsets.all(15),
                 decoration: BoxDecoration(
                   color: const Color.fromARGB(255, 255, 152, 68),
                   borderRadius: BorderRadius.circular(10),
@@ -64,6 +64,19 @@ class MainApp extends StatelessWidget {
                            Icon(Icons.settings, color: Colors.grey, size: 40),
                            Icon(Icons.telegram, color: Colors.orangeAccent, size: 40),
                         ],
+                       ),
+
+                       Column(
+                        mainAxisAlignment: MainAxisAlignment.end,
+                        crossAxisAlignment: CrossAxisAlignment.center,
+                        children: [
+                          Text('titre principal', style: TextStyle(fontSize: 20)),
+                          SizedBox(height: 45,),
+                          Text('Sous-titre ou description'),
+                          Icon(Icons.thumb_up, color: const Color.fromARGB(255, 17, 33, 140), size: 20),
+
+                        ],
+
                        ),
 
             ],

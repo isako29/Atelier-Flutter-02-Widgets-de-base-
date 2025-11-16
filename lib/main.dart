@@ -33,7 +33,7 @@ class MainApp extends StatelessWidget {
                 margin: EdgeInsets.all(20),
                 padding: EdgeInsets.all(16),
                 decoration: BoxDecoration(
-                  color: const Color.fromARGB(255, 255, 68, 102),
+                  color: const Color.fromARGB(100, 255, 68, 102),
                   borderRadius: BorderRadius.circular(8),
                   ),
                   child: Text(
